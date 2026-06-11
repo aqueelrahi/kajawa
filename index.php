@@ -1,1 +1,5 @@
-echo <?php echo "Hello Kajawa"; ?> > index.php
+ <?php echo "Hello Kajawa"; ?> > 
+<?php
+echo "Hello Kajawa";
+echo "Git Learning";
+?>
